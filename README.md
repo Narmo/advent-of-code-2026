@@ -4,9 +4,10 @@ Advent of Code[^aoc] [Kotlin] project created [Advent of Code Kotlin Template][t
 
 # Notes
 
-| Day |        Notes        |
-|:---:|:-------------------:|
-|  1  | Well, that was easy. |
+| Day |           Notes            |
+|:---:|:--------------------------:|
+|  1  |    Well, that was easy.    |
+|  2  | Ugly code, but works fast. |
 
 [^aoc]:
 [Advent of Code][aoc] – An annual event of Christmas-oriented programming challenges started December 2015.
